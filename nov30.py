@@ -1,4 +1,3 @@
-from idlelib import sidebar
 
 import streamlit as st
 from pypdf import PdfReader
